@@ -26,7 +26,7 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['pluginname']           = 'Rubric Builder';
-$string['managetemplates']      = 'Manage rubric templates';
+$string['rubricbuilder:managetemplates'] = 'Manage rubric templates';
 
 // Admin settings (colour customization per mode).
 $string['settings_rubriccolor']            = 'Rubric colour';
