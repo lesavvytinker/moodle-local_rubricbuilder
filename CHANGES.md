@@ -1,5 +1,9 @@
 # Changelog — local_rubricbuilder
 
+## 0.18 (2026-12-24)
+
+- Fix: the "Manage rubric templates" permission had no name in Moodle's role settings, because its language string was missing the `rubricbuilder:` prefix. No other changes.
+
 ## 0.17 (2026-10-06)
 
 - Documentation only: README brought up to date with current features (Checklist mode, per-criterion comments, editing existing/previous marking, split-view navigation, colour settings). No functional changes.
